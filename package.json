@@ -24,7 +24,7 @@
     "bitmap"
   ],
   "author": "Isaiah Odhner <isaiahodhner@gmail.com>",
-  "main": "src/electron-main.js",
+  "main": "classic/src/electron-main.js",
   "config": {
     "forge": {
       "packagerConfig": {},
